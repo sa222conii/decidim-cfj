@@ -29,10 +29,10 @@ git clone git@github.com:codeforjapan/decidim-cfj.git
 
 ### 2.3 bundlerのインストール
 
-通常、Ruby 3.2.6ではbundler 2.3.7が標準でインストールされているはずですが、何かしらの事情でインストールされていない場合は改めてインストールしてください。
+通常、Ruby 3.2.6ではbundler 2.4.21が標準でインストールされているはずですが、何かしらの事情でインストールされていない場合は改めてインストールしてください。
 
 ```
-gem install bundler:2.3.7
+gem install bundler:2.4.21
 ```
 
 ### 2.4 DBのユーザーとパスワードの設定
